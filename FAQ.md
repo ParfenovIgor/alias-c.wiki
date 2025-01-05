@@ -39,3 +39,21 @@ The stdlib implements the subset of libc functions with the same functionality. 
 ## What is altlib?
 
 The altlib implements the subset of libc functions with the same functionality. The tests use these implementations.
+
+## What does underscores mean in function names?
+
+Initially, the stdlib functions were prepended with an underscore to make sure, that these implementations are used instead of system C compiler's.
+
+When work with altlib had been started, its functions were appended with underscore, since initially the altlib linked with stdlib (now it is not the case).
+
+## I see arrays in compiler source code, but they are not documented. Can I use them?
+
+The arrays work now, but in weird manner. They are stored in *bss* section, instead of stack, which means recursive calls of the function own the same array.
+
+Correct implementation of arrays is limited by current time system. It will be changed in future.
+
+## I see string literals in compiler source code, but they are not documented. Can I use them?
+
+Yes, but carefully. String literals are stored in *rodata* section, which means if you will try to write on them, the program will get segmentation fault.
+
+Currently there are no constants in language. It will be changed in future.
