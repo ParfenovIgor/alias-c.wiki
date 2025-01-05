@@ -38,4 +38,4 @@ The stdlib implements the subset of libc functions with the same functionality. 
 
 ## What is altlib?
 
-The altlib implements small set of functions on alias language. The tests use these implementations. Soon the altlib will become bigger.
+The altlib implements the subset of libc functions with the same functionality. The tests use these implementations.
