@@ -25,11 +25,11 @@
 * * * * `out`
 * * * * * `xxx`
 * * * * `main.al`
-* `integration` - the programs, which write to stdout. The programs are checked using set of tests with answers.
-* * `xxx.al`
-* * `xxx.out`
-* `perf` - the pairs of same programs with measurable execution time, written in alias and C. The programs' execution times are compared.
-* * `xxx.al`
-* * `xxx.c`
-* `unit` - the programs, which demonstrate the alias language and used to generate language reference.
-* * `xxx.al`
+* * `integration` - the programs, which write to stdout. The programs are checked using set of tests with answers.
+* * * `xxx.al`
+* * * `xxx.out`
+* * `perf` - the pairs of same programs with measurable execution time, written in alias and C. The programs' execution times are compared.
+* * * `xxx.al`
+* * * `xxx.c`
+* * `unit` - the programs, which demonstrate the alias language and used to generate language reference.
+* * * `xxx.al`
